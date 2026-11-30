@@ -1,4 +1,4 @@
-const API_URL = 'http://18.216.100.122:3000/products';
+const API_URL = 'http://18.118.134.192:3000/products';
 
 const productList = document.querySelector('#products');
 const emptyState = document.querySelector('#empty-state');
